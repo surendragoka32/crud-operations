@@ -1,0 +1,29 @@
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-muted);
+  margin-bottom: var(--space-4);
+}
+
+.backLink:hover {
+  color: var(--color-primary);
+}
+
+.heading {
+  font-size: 24px;
+  margin-bottom: var(--space-1);
+}
+
+.subtitle {
+  color: var(--color-muted);
+  font-size: 14px;
+  margin: 0 0 var(--space-5);
+}
+
+.errorText {
+  color: var(--color-danger-dark);
+  font-size: 14px;
+  margin-bottom: var(--space-4);
+}

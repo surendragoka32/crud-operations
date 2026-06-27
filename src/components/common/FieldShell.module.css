@@ -1,0 +1,33 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.label {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--color-ink);
+}
+
+.requiredMark {
+  color: var(--color-danger);
+  margin-left: 2px;
+}
+
+.helperText {
+  font-size: 12px;
+  color: var(--color-muted);
+}
+
+.errorText {
+  font-size: 12px;
+  color: var(--color-danger-dark);
+  font-weight: 500;
+}
+
+.invalidControl {
+  border-color: var(--color-danger) !important;
+}

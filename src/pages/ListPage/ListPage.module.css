@@ -1,0 +1,29 @@
+.pageHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-5);
+  margin-bottom: var(--space-5);
+}
+
+.subtitle {
+  margin: var(--space-1) 0 0;
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.statusText {
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.errorText {
+  color: var(--color-danger-dark);
+  font-size: 14px;
+}
+
+@media (max-width: 560px) {
+  .pageHeader {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,48 @@
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-muted);
+  margin-bottom: var(--space-4);
+}
+
+.backLink:hover {
+  color: var(--color-primary);
+}
+
+.pageHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-5);
+  margin-bottom: var(--space-5);
+}
+
+.heading {
+  font-size: 24px;
+  margin-bottom: var(--space-1);
+}
+
+.subtitle {
+  color: var(--color-muted);
+  font-size: 14px;
+  margin: 0;
+}
+
+.statusText {
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.errorText {
+  color: var(--color-danger-dark);
+  font-size: 14px;
+  margin-bottom: var(--space-4);
+}
+
+@media (max-width: 560px) {
+  .pageHeader {
+    flex-direction: column;
+  }
+}
